@@ -1,0 +1,180 @@
+# Space Shooter Lite - Project Requirements
+# This is a React + Vite project using npm/Node.js
+
+# ===========================================
+# SYSTEM REQUIREMENTS
+# ===========================================
+# Node.js: v16.0.0 or higher (v18+ recommended)
+# npm: v7.0.0 or higher (comes with Node.js)
+# Browser: Modern browser with ES6+ support (Chrome, Firefox, Safari, Edge)
+
+# ===========================================
+# INSTALLATION STEPS
+# ===========================================
+# 1. Ensure Node.js and npm are installed:
+#    node --version
+#    npm --version
+#
+# 2. Install project dependencies:
+#    npm install
+#
+# 3. Start development server:
+#    npm run dev
+#
+# 4. Build for production:
+#    npm run build
+
+# ===========================================
+# CORE DEPENDENCIES (Production)
+# ===========================================
+# React - UI Library
+react@^19.2.7
+
+# React DOM - React renderer for web
+react-dom@^19.2.7
+
+# ===========================================
+# DEVELOPMENT DEPENDENCIES
+# ===========================================
+# Vite - Fast build tool and dev server
+vite@^8.1.1
+
+# Vite React Plugin - Official React plugin for Vite
+@vitejs/plugin-react@^6.0.3
+
+# ESLint - JavaScript linting tool
+eslint@^10.6.0
+
+# ESLint Core JavaScript Rules
+@eslint/js@^10.0.1
+
+# ESLint React Hooks Plugin
+eslint-plugin-react-hooks@^7.1.1
+
+# ESLint React Refresh Plugin
+eslint-plugin-react-refresh@^0.5.3
+
+# TypeScript React Type Definitions
+@types/react@^19.2.17
+
+# TypeScript React DOM Type Definitions
+@types/react-dom@^19.2.3
+
+# Globals - Global identifiers from different JavaScript environments
+globals@^17.7.0
+
+# ===========================================
+# OPTIONAL TOOLS (Not included but recommended)
+# ===========================================
+# Git - Version control system
+# VS Code - Code editor (or any preferred IDE)
+# Chrome DevTools - For debugging
+
+# ===========================================
+# NPM SCRIPTS AVAILABLE
+# ===========================================
+# npm run dev       - Start development server (http://localhost:5173)
+# npm run build     - Build production bundle to /dist
+# npm run preview   - Preview production build locally
+# npm run lint      - Run ESLint to check code quality
+
+# ===========================================
+# GAME SPECIFICATIONS
+# ===========================================
+# Game Board: 700px width x 400px height
+# Frame Rate: ~25 FPS (40ms intervals)
+# Game Duration: 60 seconds
+# Number of Lanes: 3
+# Number of Enemies: 3 (concurrent)
+# Enemy Speed: 5px per 40ms
+# Laser Speed: 10px per 40ms
+# Enemy Size: 55px (font-size)
+# Spaceship Size: 55px (font-size)
+# Laser Size: 35px (font-size)
+
+# ===========================================
+# BROWSER COMPATIBILITY
+# ===========================================
+# Chrome: 90+
+# Firefox: 88+
+# Safari: 14+
+# Edge: 90+
+# Opera: 76+
+
+# ===========================================
+# FEATURES IMPLEMENTED
+# ===========================================
+# ✅ Spaceship movement (3 lanes)
+# ✅ Laser shooting mechanism
+# ✅ Enemy spawning and movement
+# ✅ Collision detection
+# ✅ Score tracking
+# ✅ Timer countdown
+# ✅ Game over screen
+# ✅ Restart functionality
+# ✅ Responsive controls
+# ✅ CSS animations and transitions
+
+# ===========================================
+# TECHNICAL STACK
+# ===========================================
+# Frontend Framework: React 19.2.7
+# Build Tool: Vite 8.1.1
+# Language: JavaScript (ES6+)
+# Styling: CSS3
+# State Management: React useState & useEffect hooks
+# Module System: ES Modules
+
+# ===========================================
+# FILE SIZE (Approximate)
+# ===========================================
+# Development: ~3-5 MB (with node_modules)
+# Production Build: ~150-200 KB (minified)
+# Initial Load Time: < 1 second (on fast connection)
+
+# ===========================================
+# PERFORMANCE TARGETS
+# ===========================================
+# First Contentful Paint: < 1.5s
+# Time to Interactive: < 2.5s
+# Lighthouse Score: 90+
+# FPS: Consistent 60fps gameplay
+
+# ===========================================
+# TESTING CHECKLIST
+# ===========================================
+# ☐ Spaceship moves correctly between lanes
+# ☐ Laser fires and moves upward
+# ☐ Enemies spawn and move downward
+# ☐ Collision detection works accurately
+# ☐ Score increments on enemy hit
+# ☐ Timer counts down properly
+# ☐ Game ends when timer reaches 0
+# ☐ Play Again button resets game state
+# ☐ No console errors
+# ☐ Responsive on different screen sizes
+
+# ===========================================
+# DEPLOYMENT OPTIONS
+# ===========================================
+# - Vercel (recommended for Vite projects)
+# - Netlify
+# - GitHub Pages
+# - Firebase Hosting
+# - AWS S3 + CloudFront
+# - Any static hosting service
+
+# ===========================================
+# ENVIRONMENT VARIABLES (if needed)
+# ===========================================
+# VITE_API_URL=your_api_url_here
+# VITE_APP_TITLE=Space Shooter Lite
+
+# ===========================================
+# NOTES
+# ===========================================
+# - This is a client-side only application
+# - No backend or database required
+# - All game logic runs in the browser
+# - Game state is not persisted (resets on page reload)
+# - Uses emoji characters for game entities (🚀, 🦠, 🔴)
